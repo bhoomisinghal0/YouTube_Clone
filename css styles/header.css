@@ -1,0 +1,110 @@
+.searchbar{
+          
+            display:block;
+        }
+.upper-sec{
+    height:55px;
+
+    display: flex;
+    flex-direction: row;
+    max-width: 500x;
+    justify-content: space-between;
+}
+
+.center-sec{
+    display:flex;
+    flex:1;
+    align-items: center;
+   max-width: 600px;
+    width: 0;
+    justify-content: center;
+    margin-right: 0px;
+    margin-left: 75px;
+}
+
+.left-sec{
+    display:flex;
+    align-items: center;
+   
+   
+}
+.right-sec{
+    width:220px;
+    margin-right: 2px;
+   display: flex;
+   align-items: center;
+   
+   flex-shrink: 0;
+
+}
+
+.menu{
+    margin-left:25px ;
+    margin-right:22px ;
+   
+    width:22px;
+    height:17px;
+}
+.logo{
+    height:28px;
+    width:110px;
+     margin-bottom: 4px;
+}
+.searchbar{
+    
+    border-color: rgb(197, 193, 193);
+    border-style:solid;
+    border-width:1px;
+    flex:1;
+    height:37px;
+    border-radius:20px;
+    padding-left: 18px;
+    font-size: 16px;
+    color:inherit;
+    box-shadow: inset 1px 2px 3px rgba(0,0,0,0.05);
+    width:0;
+}
+.srch-but{
+    background-color: white;
+    height:44px;
+    border:none;
+    margin-bottom:2px;
+}
+.sicon{
+    margin-bottom:1px;
+    margin-left:-32px;
+    height:44px;
+}
+.mic-but{
+    background-color: white;
+    border:none;
+    margin-bottom: 0px;
+    vertical-align: -4px;
+    
+}
+.micicon{
+    width:44px;
+    height:44px;
+     margin-bottom: 0px;
+      vertical-align: -4px;
+     
+}
+.create{
+     width:98px;
+    height:40px;
+    margin-right: 6px;
+    margin-left: 0px;
+}
+.bell{
+     width:22px;
+    height:24px;
+    margin-left: 8px;
+    margin-right:33px;
+}
+.current-profile{
+     width:32px;
+    height:32px;
+    border-radius: 25px;
+    margin-right: 0px;
+    
+}
