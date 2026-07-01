@@ -1,15 +1,17 @@
-.searchbar{
-          
-            display:block;
-        }
-.upper-sec{
+.header{
     height:55px;
 
     display: flex;
     flex-direction: row;
     max-width: 500x;
     justify-content: space-between;
-}
+    position:fixed;
+    top:0px;
+    left:0px;
+    right: 0px;
+    background-color: white;
+    z-index: 100;
+}   
 
 .center-sec{
     display:flex;
@@ -44,12 +46,38 @@
    
     width:22px;
     height:17px;
+    cursor: pointer;
 }
 .logo{
     height:28px;
     width:110px;
      margin-bottom: 4px;
+     cursor: pointer;
 }
+.logo-but{
+    position: relative;
+}
+
+.logo-but .tooltip{
+    position:absolute;
+    border-color: black;
+    background-color: rgba(0,0,0,0.6);
+    font-size: 12px;
+    color:white;
+    padding: 11px 8px;
+    border-radius: 5px;
+    bottom:-50px;
+    right:10px;
+    opacity:0;
+    transition: opacity 0.15s;
+    pointer-events:none;
+    font-family: arial;
+}
+
+.logo-but:hover .tooltip{
+    opacity:1;
+}
+
 .searchbar{
     
     border-color: rgb(197, 193, 193);
@@ -64,23 +92,69 @@
     box-shadow: inset 1px 2px 3px rgba(0,0,0,0.05);
     width:0;
 }
+
 .srch-but{
     background-color: white;
     height:44px;
     border:none;
     margin-bottom:2px;
+    position: relative;
+    cursor: pointer;
+}
+
+.srch-but .tooltip{
+    position:absolute;
+    border-color: black;
+    background-color: rgba(0,0,0,0.6);
+    font-size: 12px;
+    color:white;
+    padding: 11px 8px;
+    border-radius: 5px;
+    bottom:-50px;
+    right:10px;
+    opacity:0;
+    transition: opacity 0.15s;
+    pointer-events:none;
+}
+
+.srch-but:hover .tooltip{
+    opacity:1;
 }
 .sicon{
     margin-bottom:1px;
     margin-left:-32px;
     height:44px;
 }
+
+
 .mic-but{
     background-color: white;
     border:none;
     margin-bottom: 0px;
     vertical-align: -4px;
+    position: relative;
+    cursor: pointer;
+}
+
+.mic-but .tooltip{
+     position:absolute;
+    border-color: black;
+    background-color: rgba(0,0,0,0.6);
+    font-size: 12px;
+    color:white;
+    width: 140px;
+    padding: 10px 1px;
+    border-radius: 5px;
+    bottom:-50px;
     
+    right:-50px;
+    opacity:0;
+    transition: opacity 0.15s;
+    pointer-events:none;
+}
+
+.mic-but:hover .tooltip{
+    opacity:1;
 }
 .micicon{
     width:44px;
@@ -94,17 +168,56 @@
     height:40px;
     margin-right: 6px;
     margin-left: 0px;
+    cursor: pointer;
 }
 .bell{
      width:22px;
     height:24px;
     margin-left: 8px;
     margin-right:33px;
+    cursor: pointer;
+}
+.bell_red{
+    position:relative;
+}
+.noti{
+    font-family: Roboto,Arial;
+    font-size: 12px;
+    position:absolute;
+    top:-7px;
+    right:25px;
+    background-color: rgb(212, 21, 21);
+    color:white;
+    padding: 1px 5px;
+    border-radius:100px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+}
+
+.bell_red .tooltip{
+    position:absolute;
+    border-color: black;
+    background-color: rgba(0,0,0,0.6);
+    font-size: 12px;
+    color:white;
+    font-family: Roboto,Arial;
+    padding: 11px 8px;
+    border-radius: 5px;
+    bottom:-50px;
+    left:-15px;
+    opacity:0;
+    transition: opacity 0.15s;
+    pointer-events:none;
+}
+.bell_red:hover .tooltip{
+    opacity:1;
 }
 .current-profile{
      width:32px;
     height:32px;
     border-radius: 25px;
     margin-right: 0px;
+    cursor: pointer;
     
 }

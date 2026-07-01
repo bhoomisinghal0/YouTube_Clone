@@ -1,0 +1,59 @@
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position:fixed;
+    top:-80px;
+    bottom: 0px;
+    left:0px;
+    width:72px;
+    z-index:200;
+}
+.sidebar div{
+    display: flex;
+    flex-direction: column;
+     justify-content: center;
+    align-items: center;
+    width:64px;
+    height:76px;
+    margin-bottom: 1px;
+    cursor:pointer;
+    
+}
+.sidebar div:hover{
+    background-color:rgb(234, 232, 232);
+    border-radius:10px;
+}
+.home{
+    height:23px;
+    width:26px;
+    padding-bottom: 0px;
+    padding-top:20px;
+    
+}
+.shorts_icon{
+    height:27px;
+    width:23px;
+    padding-top: 20px;
+}
+.subscription{
+    height:25px;
+    width:28px;
+    padding-top: 19px;
+}
+.you_pro{
+    height:26px;
+    width:26px;
+    padding-top: 19px;
+}
+
+.sidebar_contents_name{
+    font-family: Roboto,Arial;
+    font-size:10px;
+    padding-bottom: 16px;
+}
+.sidebar div img{
+    margin-bottom:6px ;
+}
+
