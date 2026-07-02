@@ -61,3 +61,7 @@
                 font-weight:500;
                 padding: 1px 4px;
             }
+            .video-link{
+                text-decoration: none;
+                color:black;
+            }
